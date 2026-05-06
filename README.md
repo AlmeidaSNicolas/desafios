@@ -1,73 +1,62 @@
-# React + TypeScript + Vite
+## 👨‍💻 Autor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Nicolas Sales de Almeida**Aqui está um modelo de README estruturado, limpo e direto para o seu repositório de estudos. Você pode copiar e colar diretamente no seu arquivo `README.md` e ir marcando os *checkboxes* conforme avança nos estudos.
+```markdown
+# ⚛️ React Hooks - Guia de Estudos e Prática
 
-Currently, two official plugins are available:
+Este repositório é dedicado ao estudo profundo e prático dos Hooks do React. O objetivo principal deste projeto é consolidar uma base sólida nos fundamentos do React e no ecossistema moderno de desenvolvimento frontend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tecnologias Utilizadas
 
-## React Compiler
+*   **React (v19)**
+*   **TypeScript**
+*   **Vite**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📚 Tópicos e Hooks Abordados
 
-## Expanding the ESLint configuration
+Abaixo está o roteiro de estudos práticos implementados neste repositório, cobrindo desde os hooks essenciais até a criação de lógicas customizadas:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Hooks Básicos
+- [ X ] `useState`: Gerenciamento de estado local.
+- [ X ] `useEffect`: Efeitos colaterais, consumo de APIs e ciclo de vida.
+- [ ] `useContext`: Compartilhamento de dados sem *prop drilling*.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Hooks Adicionais / Performance
+- [ ] `useRef`: Acesso direto a elementos da DOM e valores mutáveis que não causam re-render.
+- [ ] `useReducer`: Alternativa ao `useState` para lógicas de estado mais complexas.
+- [ ] `useMemo`: Memorização de cálculos pesados para otimização de performance.
+- [ ] `useCallback`: Memorização de funções passadas como props.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Hooks Customizados
+- [ ] Criação de `Custom Hooks` reutilizáveis (ex: `useFetch`, `useLocalStorage`, `useToggle`).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 Como executar este projeto
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Siga os passos abaixo para rodar o projeto localmente:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. Clone o repositório:
+```bash
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+Acesse o diretório do projeto:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Bash
+cd nome-do-repositorio
+Instale as dependências:
+
+Bash
+npm install
+Inicie o servidor de desenvolvimento:
+
+Bash
+npm run dev
+
+👨‍💻 Autor
+Nicolas Sales de Almeida
+
+Desenvolvedor Fullstack focado em Frontend.
+
+📺 YouTube: Stack do Almeida
+
+💼 LinkedIn: https://www.linkedin.com/in/nicolas-almeida-/
+
+🐙 GitHub: @AlmeidaSNicolas
